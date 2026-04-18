@@ -59,8 +59,7 @@ python tools/generate_data.py
 python tools/plot_bench.py
 ```
 
-## GIF Demo
-![HFT Parser Demo](https://i.imgur.com/example.gif)
+
 
 ## License
 MIT
