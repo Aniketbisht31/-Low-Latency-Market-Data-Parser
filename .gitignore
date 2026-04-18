@@ -1,0 +1,29 @@
+# Build directories
+build/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+
+# Generated files
+flatc_schema_generated.h
+*_generated.py
+HFT/
+
+# Benchmarks data
+benchmarks/*.csv
+benchmarks/*.png

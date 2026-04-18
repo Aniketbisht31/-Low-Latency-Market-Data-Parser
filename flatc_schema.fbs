@@ -1,0 +1,13 @@
+namespace HFT;
+
+enum Side : byte { Bid = 0, Ask = 1 }
+
+table Tick {
+  symbol:string;
+  price:double;
+  volume:double;
+  timestamp:uint64; // nanoseconds since epoch
+  side:Side;
+}
+
+root_type Tick;
